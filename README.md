@@ -1,4 +1,6 @@
-# LUMA AI
+<p align="center">
+  <img src=".github/assets/luma-hero.svg" alt="LUMA AI — Multimodal accessibility platform" width="100%" />
+</p>
 
 Multimodal accessibility web application supporting voice-guided forms, Indian Sign Language (ISL) gesture recognition, hands-free head-tracking navigation, plain-language document simplification, and multilingual interaction in English (`en`), Hindi (`hi`), and Marathi (`mr`).
 
@@ -12,6 +14,12 @@ Multimodal accessibility web application supporting voice-guided forms, Indian S
 - **Showcase Sandbox (`ShowcaseSandboxView`)**: Interactive walkthrough of 9 LUMA core states (`IDLE`, `LISTENING`, `VISION`, `SIGN`, `THINKING`, `RESOLVE`, `TRANSLATE`, `FORM_ASSIST`, `ALERT`).
 - **Additional Included Modules**: `VisualNarratorView` (scene, medicine, and `tesseract.js` OCR narration) and `SchemeAssistantView` (welfare scheme eligibility lookup) are present in `src/components/experiences/` with matching backend routes.
 
+## System Flow
+
+<p align="center">
+  <img src=".github/assets/luma-pipeline.svg" alt="LUMA AI multimodal processing pipeline" width="100%" />
+</p>
+
 ## Tech Stack
 
 - **Frontend**: React 19, TypeScript, Vite 8, Tailwind CSS 4, Framer Motion, Lucide React
@@ -22,6 +30,7 @@ Multimodal accessibility web application supporting voice-guided forms, Indian S
 ## Project Structure
 
 ```text
+├── .github/assets/                # Animated SVG banners for documentation
 ├── public/                        # Static assets (logo, favicon, icons, background)
 ├── server/
 │   └── index.ts                   # Express API server (default port 3001)
@@ -50,7 +59,7 @@ Multimodal accessibility web application supporting voice-guided forms, Indian S
 ### Prerequisites
 
 - Node.js 18+ and npm
-- Browser with webcam and microphone permissions (for sign, gaze, and voice features)
+- Browser with webcam and microphone permissions (for sign, gaze, and voice modules)
 
 ### Installation
 
